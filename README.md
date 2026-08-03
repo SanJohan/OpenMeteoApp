@@ -6,14 +6,6 @@ La aplicación obtiene primero las coordenadas de la ciudad mediante la **Geocod
 
 ---
 
-# 📸 Vista previa
-
-> Agrega aquí una captura de pantalla de tu aplicación.
-
-![Captura de la aplicación](./screenshots/weather-app.png)
-
----
-
 # ✨ Características
 
 * 🔍 Búsqueda del clima por nombre de ciudad.
@@ -52,8 +44,6 @@ weather-app/
 ├── index.html
 ├── app.js
 ├── README.md
-└── screenshots/
-    └── weather-app.png
 ```
 
 ---
@@ -103,40 +93,6 @@ Durante el desarrollo del proyecto se utilizó inteligencia artificial como herr
 * Proponer mejoras en el manejo de errores.
 
 Todas las sugerencias fueron revisadas y contrastadas con la documentación oficial de Open-Meteo antes de ser implementadas.
-
----
-
-# 🧪 Casos de prueba
-
-Se realizaron pruebas para verificar el correcto funcionamiento de la aplicación, incluyendo:
-
-* ✅ Ciudad válida.
-* ✅ Ciudad inexistente.
-* ✅ Entrada vacía.
-* ✅ Error al consultar la API.
-* ✅ Reutilización de datos almacenados en caché.
-
----
-
-# 🔒 Seguridad
-
-El proyecto utiliza la API pública de Open-Meteo, por lo que **no requiere claves de API**.
-
-No se almacena información personal del usuario; únicamente se guardan temporalmente en `localStorage` los datos del clima consultados para optimizar el rendimiento.
-
----
-
-# 🚀 Posibles mejoras
-
-Algunas funcionalidades que podrían incorporarse en futuras versiones son:
-
-* Mostrar iconos según el código meteorológico.
-* Pronóstico para los próximos días.
-* Geolocalización del usuario.
-* Diseño responsive para dispositivos móviles.
-* Cambio entre grados Celsius y Fahrenheit.
-* Historial de búsquedas recientes.
-* Soporte para múltiples idiomas.
 
 ---
 
