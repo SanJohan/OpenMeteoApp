@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clima Open-Meteo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#f4f7fb;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container{
+
+    width:380px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+    text-align:center;
+
+}
+
+h1{
+
+    margin-bottom:25px;
+
+    color:#1f2937;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    margin-bottom:15px;
+
+}
+
+input:focus{
+
+    outline:none;
+
+    border-color:#3b82f6;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+#result{
+
+    margin-top:25px;
+
+    text-align:left;
+
+    line-height:1.8;
+
+}
+
+#result h3{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+    color:#2563eb;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌤️ Clima Actual</h1>
+
+    <input
+        id="city"
+        type="text"
+        placeholder="Ingrese una ciudad">
+
+    <button id="search">
+        Consultar clima
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
